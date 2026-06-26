@@ -1,9 +1,11 @@
 import { Nav } from "@/components/sections/Nav";
 import { Hero } from "@/components/sections/Hero";
-import { Philosophy } from "@/components/sections/Philosophy";
+import { Manifesto } from "@/components/sections/Manifesto";
 import { Workshop } from "@/components/sections/Workshop";
-import { Process } from "@/components/sections/Process";
-import { About } from "@/components/sections/About";
+import { HowWeCraft } from "@/components/sections/HowWeCraft";
+import { SelectedCraft } from "@/components/sections/SelectedCraft";
+import { Principles } from "@/components/sections/Principles";
+import { Notes } from "@/components/sections/Notes";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
 
@@ -13,10 +15,12 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <Philosophy />
+        <Manifesto />
         <Workshop />
-        <Process />
-        <About />
+        <HowWeCraft />
+        <SelectedCraft />
+        <Principles />
+        <Notes />
         <Contact />
       </main>
       <Footer />
