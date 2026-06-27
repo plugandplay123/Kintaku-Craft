@@ -19,7 +19,7 @@ run = "pnpm --filter @workspace/kintaku run dev"
 
 [services.production]
 build = [ "pnpm", "--filter", "@workspace/kintaku", "run", "build" ]
-publicDir = "artifacts/kintaku/dist/public"
+publicDir = "artifacts/kintaku/dist"
 serve = "static"
 
 [[services.production.rewrites]]
